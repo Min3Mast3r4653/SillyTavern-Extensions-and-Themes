@@ -190,11 +190,6 @@ Creator: [aikohanasaki](https://github.com/aikohanasaki)<br>
 Link: https://github.com/aikohanasaki/SillyTavern-LorebookOrdering<br>
 Description: A SillyTavern extension that adds lorebook-level priority management and budgeting to World Info. Allows complete control over which lorebooks activate first and allows limiting "hungry" lorebooks. Perfect for users with multiple lorebooks who need fine-grained control over World Info behavior.
 
-### Lorebook Sticky Sort
-Creator: [sakanomichi](https://github.com/sakanomichi)<br>
-Link: https://github.com/sakanomichi/SillyTavern-LorebookStickySort<br>
-Description: Automatically remembers your preferred sort order for each individual lorebook.
-
 ### Lore Spoilers
 Creator: [cha1latte](https://github.com/cha1latte)<br>
 Link: https://github.com/cha1latte/lore-spoilers<br>
